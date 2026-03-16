@@ -3,7 +3,7 @@ import google.generativeai as genai
 from typing import List
 
 # Configure the Gemini API
-api_key = os.environ.get("GEMINI_API_KEY", "AIzaSyBNyjCNb7FYXK8ZLOXRiL2iKweOXop8Jlc")
+api_key = os.environ.get("GEMINI_API_KEY", "key")
 if api_key:
     genai.configure(api_key=api_key)
 
